@@ -1,0 +1,13 @@
+
+Name
+----
+delete patient_id.png
+get patients.png
+patch patient_id.png
+patch user_id.png
+post login.png
+post patient.png
+post register.png
+swagger.png
+swaggerui.png
+
