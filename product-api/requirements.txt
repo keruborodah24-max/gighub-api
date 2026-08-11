@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pytest
+pytest-cov
+httpx
+python-dotenv
+passlib
+python-jose
+bcrypt
